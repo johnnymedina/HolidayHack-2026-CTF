@@ -174,4 +174,3 @@ Server: Google Frontend
 
 ---
 
-*Notes: this report documents the solution as recorded in the provided screenshots, console/HTTP transcript, and session notes. No requests, payloads, or decoding steps were re-run while preparing it. The supplied DTMF note (`train_station.wav` → PIN `41662890`) is a separate challenge — it isn't referenced in the 5n4ck3y materials, whose keypad code is `8675309` — so it is not included here.*
